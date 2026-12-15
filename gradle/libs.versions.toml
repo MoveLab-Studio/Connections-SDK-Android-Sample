@@ -1,11 +1,11 @@
 [versions]
-agp = "8.9.3"
+agp = "9.3.0"
 kotlin = "2.3.0"
 coreKtx = "1.15.0"
 lifecycleRuntimeKtx = "2.8.7"
 activityCompose = "1.9.3"
 composeBom = "2024.12.01"
-connectionsSDK = "3.19.0"
+connectionsSDK = "3.20.0"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -23,5 +23,4 @@ connections-sdk-rowing = { group = "mls.connections", name = "capability-rowing"
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
-kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
 kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
